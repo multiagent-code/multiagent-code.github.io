@@ -1,3 +1,4 @@
+console.log('app.js version: 4');
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {FontLoader} from 'three/addons/loaders/FontLoader.js';
