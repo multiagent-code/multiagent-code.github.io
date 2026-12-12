@@ -1,4 +1,4 @@
-console.log('app.js version: 8');
+console.log('app.js version: 9');
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {FontLoader} from 'three/addons/loaders/FontLoader.js';
